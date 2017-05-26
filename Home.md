@@ -24,5 +24,6 @@
 ![Thêm ](https://github.com/malartsoft/imagemo/blob/master/20.png)
 ![thêm ](https://github.com/malartsoft/imagemo/blob/master/18.png)
 ## 2. Đặc tả hệ thống 
-### _ 2.1 Sơ đồ usecase
+### _ 2.1 Sơ đồ usecase![usecase](https://github.com/malartsoft/imagemo/blob/master/1.png)
+
 ### _ 2.2 Đặc tả usecase 
